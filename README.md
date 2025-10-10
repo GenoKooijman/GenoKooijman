@@ -6,7 +6,7 @@
   <a href="mailto:contact.genok@gmail.com">Email</a>
 </div>
 
-> A freelance Web Develope.
+> A freelance Web Developer.
 
 ## Tech Stack
 
