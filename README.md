@@ -24,6 +24,6 @@
 
 ## Current Projects
 
-- [`Metaforge`]((https://metaforge.app/))
+- [`Metaforge`]([(https://metaforge.app/)])
   
 
