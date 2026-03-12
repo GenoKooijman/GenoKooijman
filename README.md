@@ -1,12 +1,6 @@
 # Hey, I'm Geno
 
-<div align="center">
-  <a href="#">Portfolio</a>
-  •
-  <a href="mailto:contact.genok@gmail.com">Email</a>
-</div>
-
-> A freelance Web Developer.
+> Web developer
 
 ## Tech Stack
 
