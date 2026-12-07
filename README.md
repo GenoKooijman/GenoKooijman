@@ -1,6 +1,6 @@
 # Hey, I'm Geno
 
-> Web developer
+> developer
 
 ## Tech Stack
 
